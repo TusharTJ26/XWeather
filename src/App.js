@@ -34,26 +34,26 @@ function App() {
         <button onClick={() => handleSearch()}>Search</button>
       </div>
       {data ? (
-        <div className="cards">
-          <div>
+        <div className="weather-cards">
+          <div className="weather-card">
             <h3>Temprature</h3>
             {data.current.temp_c}°C
           </div>
-          <div>
+          <div className="weather-card">
             <h3>Humidity</h3>
             {data.current.humidity}%
           </div>
-          <div>
+          <div className="weather-card">
             <h3>Condition</h3>
             {data.current.condition.text}
           </div>
-          <div>
+          <div className="weather-card">
             <h3>Wind Speed</h3>
             {data.current.wind_kph} kph
           </div>
         </div>
       ) : (
-        <div>Loading data...</div>
+        <p>Loading data...</p>
       )}
     </div>
   );
