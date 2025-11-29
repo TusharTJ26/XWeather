@@ -1,4 +1,3 @@
-import logo from "./logo.svg";
 import "./App.css";
 import { useState } from "react";
 
@@ -22,11 +21,11 @@ function App() {
       console.log(e);
     }
   };
-  console.log(data);
   return (
     <div className="app">
       <div className="input-continer">
         <input
+          type="text"
           onChange={(e) => {
             setName(e.target.value);
           }}
